@@ -1,0 +1,116 @@
+/* Cognitive Sentinel Design System, generated from tokens.json */
+:root {
+  --brand: #5f0229;
+  --brand-600: #4a0120;
+  --brand-50: #fbf0ef;
+  --brand-25: #fdf6f4;
+  --accent: #e31837;
+  --accent-50: #fcecee;
+  --blush: #f8b4a3;
+  --ink: #29251d;
+  --body: #4a453d;
+  --subtle: #6b655b;
+  --muted: #7a7366;
+  --neutral: #9a9387;
+  --line: #e5dfd3;
+  --line-strong: #d6cebf;
+  --track: #f1ece3;
+  --sunken: #faf7f2;
+  --canvas: #ffffff;
+  --banner: #efe9de;
+  --grass: #c6d6a6;
+  --up: #067647;
+  --up-50: #ecfdf3;
+  --up-200: #abefc6;
+  --up-500: #12b76a;
+  --warn: #b54708;
+  --warn-25: #fffcf5;
+  --warn-50: #fffaeb;
+  --warn-200: #fedf89;
+  --warn-500: #f79009;
+  --down: #c9281c;
+  --down-50: #fef3f2;
+  --down-200: #fecdca;
+  --teal-50: #e3f8f6;
+  --teal-700: #0e6f67;
+  --chart-a: #8e1f4f;
+  --chart-b: #e8890c;
+  --chart-consistency: #2a9d8f;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-none: 0;
+  --radius-full: 9999px;
+  --shadow-card: 0 1px 3px rgba(41, 37, 29, 0.06);
+  --shadow-hover: 0 4px 16px -6px rgba(41, 37, 29, 0.10);
+  --shadow-popover: 0 12px 32px -8px rgba(41, 37, 29, 0.18);
+  --sidebar-width: 240px;
+  --topbar-height: 64px;
+  --content-max: 1760px;
+  --font-sans: "Inter", "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "JetBrains Mono Variable", ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+.display {
+  font-family: var(--font-sans);
+  font-size: 36px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.title {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.kpi {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.heading {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+.body-lead {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+}
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
